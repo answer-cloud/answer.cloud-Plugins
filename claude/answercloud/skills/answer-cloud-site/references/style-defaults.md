@@ -22,6 +22,19 @@ Do not ask a user for colors, fonts, radii, or shadows merely because no visual 
 Choose a fitting palette from the brief or use a neutral fallback. The guide does not require an
 Answer Cloud brand accent. Retokenize older template colors before authoring the site.
 
+## Website Art demos
+
+For the first build of a standalone site, choose from the full [Website Art](https://www.websiteart.wtf/)
+directory. These examples also work offline. Adapt the closest technique to the brief.
+
+- [Signal](https://www.websiteart.wtf/art/signal/) can frame a technical headline. Leave the
+  center clear between two rippling fields of dots, fading the distant rows and letting nearby
+  dots respond to the pointer.
+- [Stitch](https://www.websiteart.wtf/art/stitch/) can echo a textile studio's work. Draw
+  the studio's motif in rows of small V-shaped stitches and reveal it one stitch at a time.
+- [Tide](https://www.websiteart.wtf/art/tide/) can suggest a coastal landscape. Offset the
+  crests of stacked wave lines and vary their height gently as the visitor scrolls.
+
 ## Scaffold a standalone site
 
 ```sh
@@ -96,11 +109,10 @@ usable interactions intact.
 - Use lightweight CSS hero entrances. Keep the headline visible from first paint; supporting
   text, actions, and product UI may arrive in a short stagger. Keyboard focus completes entrance
   animations without making the focused control move or replaying the entrance on blur.
-- Keep the hero workspace a static, polished product illustration, separate from functional
-  navigation and product-tour controls. Do not add fake clickable tabs, task inputs, decorative
-  oversized logos, handwritten notes, or tilted slogan cards to it.
-- Use three overlapping mint/blue/lilac Aurora layers moving through continuous transform loops.
-  Retain pause/resume, pause while offscreen or in a hidden tab, and keep the white upper edge.
+- Adapt the chosen Website Art demo to the site. Replace the sample hero workspace and Aurora
+  layers where they would compete with the art. Keep product mockups separate from real controls.
+- Provide pause/resume for ambient animation and pause while offscreen or in a hidden tab.
+  Preserve the still composition with reduced motion or disabled JavaScript.
 - Keep GSAP/ScrollTrigger deferred until after page load and idle time or visitor intent. Use
   restrained reveals and a small workspace drift with native scrolling; do not hide substantive
   content in initial HTML or compete with hero entrance transforms.

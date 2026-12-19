@@ -1,7 +1,7 @@
 {
   "name": "answercloud",
   "description": "Launch a website from one prompt: share your email, organization name, and brief, then build and publish with temporary site-only access. Finish account setup by email afterward.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": {
     "name": "answer.cloud",
     "email": "jared@edgarallan.com"

@@ -12,7 +12,7 @@ explicit local/staging origin, draft-only request, or existing-site request.
 For a guest launch, the existing `POST https://app.answer.cloud/build-site` API supplies
 a reserved site and temporary credential. Use the returned `mcp_url` and the guide's HTTP
 protocol; native MCP installation is optional. Discover only the tools exposed to that
-credential. Preserve its organization, slug, and production destination; do not call
+credential. Preserve its organization, slug, and staging destination; do not call
 `prepare_site` or `create_site`. Guest access expires after 24 hours, is revoked on claim,
 and allows at most three `start_deploy`/`deploy_files` attempts. Do not apply the normal
 OAuth, organization-selection, or daily account quotas below to a guest session.
@@ -35,7 +35,7 @@ Treat tool errors as structured next steps. Common machine codes include `card_r
 Rate limits: 60 requests/minute per connection. Deploy tools also consume a daily deploy quota and
 return `deploys_remaining_today`.
 
-For the single-prompt first-site launch, pass `environment: "production"` automatically. For
+For the single-prompt first-site launch, pass `environment: "staging"` automatically. For
 other authorized deploys, ask the user to choose **staging**, **prod**, or **staging and prod**
 only when the destination is unresolved. Pass `environment: "staging"`,
 `"production"`, or `"both"` accordingly. Staging and both require an enabled release workflow;
@@ -92,7 +92,7 @@ uses one upload and one deployment quota slot. Companion (`byo_cms`) sites suppo
   `upload_command`
 - Notes: Run the returned upload command after fixing the local build directory path. It
   uploads the zip directly to storage. A single-prompt first-site launch already authorizes
-  this production deploy; do not wait for a second approval. Corrective retries reuse the same
+  this staging deploy. Do not wait for a second approval. Corrective retries reuse the same
   reservation and remain within its quota and credential expiry. Each start consumes a guest
   attempt. The signed upload URL lasts 900 seconds; retain the returned `deploy_id`,
   `expires_at`, and `max_bytes` privately. `max_bytes` is authoritative (currently 10 MiB
