@@ -1,0 +1,21 @@
+{
+  "name": "answer-cloud-sites",
+  "displayName": "Answer Cloud Sites",
+  "version": "0.1.0",
+  "description": "Create, edit, preview, and publish websites from Claude. Answer Cloud keeps the Astro source and runs builds and hosting so you can return to the same project in another conversation.",
+  "author": {
+    "name": "answer.cloud",
+    "email": "jared@answer.cloud",
+    "url": "https://www.answer.cloud"
+  },
+  "homepage": "https://www.answer.cloud",
+  "privacyPolicyUrl": "https://www.answer.cloud/blog/privacy-policy-hosted/",
+  "license": "MIT",
+  "keywords": [
+    "answer-cloud",
+    "website",
+    "astro",
+    "hosting",
+    "site-builder"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "answercloud": {
+      "type": "http",
+      "url": "https://app.answer.cloud/mcp/sites"
+    }
+  }
+}
