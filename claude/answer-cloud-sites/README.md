@@ -10,4 +10,4 @@ For account or connector help, use the [answer.cloud contact page](https://www.a
 
 Follow the [setup guide](https://app.answer.cloud/sites-in-chat) to connect regular Claude or ChatGPT and start a project. For staging evaluation, use the separate [staging guide](https://staging.answer.cloud/sites-in-chat) and staging package. New identity connections may ask you to confirm your account email before sharing it with the assistant.
 
-The current workflow supports static Astro websites with answer.cloud's managed build dependencies. Public marketplace listings remain unpublished; use a custom connection or the matching uploaded package. Staging and production use separate connections, projects, and previews. Connect to the environment where your website project is saved.
+The current workflow supports static Astro websites with answer.cloud's managed build dependencies. Staging and production use separate connections, projects, and previews. Connect to the environment where your website project is saved.
